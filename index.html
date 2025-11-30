@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="東京ディズニーリゾートのリアルタイム待ち時間情報を確認できるアプリ。ディズニーランドとディズニーシーの最新アトラクション待ち時間をチェック！">
+  <title>Tokyo Disneyland 待ち時間チェッカー ✨</title>
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏰</text></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <!-- ヘッダー -->
+  <header>
+    <h1 class="header-title">🏰 東京ディズニーランド</h1>
+    <p class="header-subtitle">リアルタイム待ち時間チェッカー</p>
+  </header>
+
+  <!-- パーク切り替えナビ -->
+  <nav class="park-nav">
+    <a href="index.html" class="nav-link active">
+      🎢 ディズニーランド
+    </a>
+    <a href="disneysea.html" class="nav-link">
+      🌊 ディズニーシー
+    </a>
+  </nav>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+    <!-- トップ5セクション -->
+    <section id="top-wait-times" class="highlight-section">
+      <h2 class="section-title">⏰ 待ち時間が長いアトラクション TOP5</h2>
+      <div id="top-5-grid" class="attractions-grid">
+        <div class="loading">
+          <div class="spinner"></div>
+          <div class="loading-text">データを読み込み中...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ボトム5セクション -->
+    <section id="bottom-wait-times" class="highlight-section">
+      <h2 class="section-title">✨ 待ち時間が短いアトラクション TOP5</h2>
+      <div id="bottom-5-grid" class="attractions-grid">
+        <div class="loading">
+          <div class="spinner"></div>
+          <div class="loading-text">データを読み込み中...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 全アトラクション -->
+    <section id="all-attractions">
+      <h2 class="section-title">📋 全アトラクション</h2>
+      <div id="park-info"></div>
+      <div id="all-attractions-grid" class="attractions-grid">
+        <div class="loading">
+          <div class="spinner"></div>
+          <div class="loading-text">データを読み込み中...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- フッター -->
+  <footer style="text-align: center; padding: 3rem 1rem; color: var(--color-text-muted); font-size: 0.875rem;">
+    <p>データ提供: <a href="https://themeparks.wiki/" target="_blank" rel="noopener"
+        style="color: var(--color-primary); text-decoration: none;">ThemeParks.wiki</a></p>
+    <p style="margin-top: 0.5rem;">このアプリは非公式です。最新情報は公式サイトをご確認ください。</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // このページはディズニーランド専用
+    window.CURRENT_PARK = 'disneyland';
+  </script>
+  <script src="app.js"></script>
+</body>
+
+</html>
